@@ -2,14 +2,23 @@
 <html lang="en">
 
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
+
     <style>
+        .ballanswer {
+            color : red;
+            font-size : 2rem;
+            font-family : "Nothing You Could Do"
+        }
     </style>
 </head>
 
 <body>
     <h1>The magic 8 ball</h1>
-    <input /><br />
-    <x-magic />
+    <input placeholder="ask me anything"/><br />
+    <x-magic class="ballanswer"/>
     <script>
         class Magic8Ball extends HTMLElement{
             connectedCallback(){
